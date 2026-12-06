@@ -4,13 +4,13 @@ year: 2018
 repo: JunaidCS032__MOTBeyondPixels
 url: https://github.com/JunaidCS032/MOTBeyondPixels
 commit: 8bf3c41
-paper: Beyond Pixels: Leveraging Geometry and Shape Cues for Online Multi-Object Tracking
+paper: "Beyond Pixels: Leveraging Geometry and Shape Cues for Online Multi-Object Tracking"
 languages: MATLAB
 ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/run_demo.sh, docker/prepare_inputs.py, docker/run_eval.py, docker/octave/bp_track.m, docker/octave/polybool.m
 base_image: ubuntu:22.04
-gpu_required: no
+gpu_required: "no"
 data: downloaded KITTI tracking labels/calib/oxts (~10 MB, public); RRC detections recovered from the repo's results/train/0005.txt and 0001.txt; authors' Data/ archive unavailable (Google Drive 404)
 demo: GNU Octave runs the upstream geometric tracker (3D-3D/3D-2D cues + Hungarian) on KITTI train seq 0005 (297 fr) and 0001 (25 fr), with cue ablations, zero-ego-motion variant and a 2D-IoU baseline; TrackEval CLEAR-MOT vs KITTI GT
 run_command: docker build -t osrr/junaidcs032__motbeyondpixels:demo . && docker run --rm --name osrr_motbp osrr/junaidcs032__motbeyondpixels:demo
@@ -20,7 +20,7 @@ fixes: Data.tar.gz on Google Drive is 404 -> detections recovered from results/t
 image_size: 1.26 GB
 build_minutes: 2
 work_minutes: 30
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
