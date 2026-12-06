@@ -93,7 +93,8 @@ Comparison with the paper:
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/ICRA/2018/repos/JunaidCS032__MOTBeyondPixels
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/JunaidCS032__MOTBeyondPixels.git
+cd JunaidCS032__MOTBeyondPixels
 docker build --progress=plain -t osrr/junaidcs032__motbeyondpixels:demo .
 docker run --rm --name osrr_motbp osrr/junaidcs032__motbeyondpixels:demo
 # keep outputs:  -e OUT=/out -v $PWD/out:/out   ; one sequence: -e SEQS=5
